@@ -175,6 +175,12 @@ dd{margin:0}
 .taller .coord{color:var(--muted);margin:0 0 12px}
 .taller .coord strong{color:var(--ink)}
 .taller .desc{color:var(--muted);max-width:52rem;margin:0}
+.taller .desc + .desc{margin-top:12px}
+.taller .source{margin:18px 0 0}
+.taller .source a{font-weight:700;text-decoration:none}
+.taller .source a:hover{text-decoration:underline}
+#activos .taller{margin-top:40px}
+#activos .taller:first-of-type{margin-top:0}
 .taller-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
 .taller-stats b{display:block;font-size:1.9rem;line-height:1.1}
 .taller-stats span{color:var(--muted);font-size:.88rem}
@@ -277,6 +283,7 @@ footer a{font-weight:600}
         <li data-i18n="role1"></li>
         <li data-i18n="role2"></li>
         <li data-i18n="role3"></li>
+        <li data-i18n="role4"></li>
       </ul>
       <p class="lead" data-i18n="hero_lead"></p>
       <div class="cta">
@@ -319,6 +326,7 @@ footer a{font-weight:600}
       <div class="card">
         <dl class="profile">
           <div><dt data-i18n="dt_affil"></dt><dd data-i18n="dd_affil"></dd></div>
+          <div><dt data-i18n="dt_lab"></dt><dd data-i18n="dd_lab"></dd></div>
           <div><dt data-i18n="dt_email"></dt><dd><a href="mailto:gilberto.jimenez@uaz.edu.mx">gilberto.jimenez@uaz.edu.mx</a><button class="copybtn" type="button" data-copy="gilberto.jimenez@uaz.edu.mx" data-i18n="copy_btn"></button></dd></div>
           <div><dt>SEMeR</dt><dd><a href="mailto:semer@uaz.edu.mx">semer@uaz.edu.mx</a> · Instagram <span class="mono">@seminariosemer</span></dd></div>
           <div><dt data-i18n="dt_profiles"></dt><dd data-i18n="dd_profiles"></dd></div>
@@ -523,6 +531,14 @@ footer a{font-weight:600}
     <h3 class="members-head" data-i18n="members_h"></h3>
     <p class="members-sub" data-i18n="members_sub"></p>
     <ol class="members" id="taller-members"></ol>
+    <article class="taller">
+      <span class="when" data-i18n="robotica_when"></span>
+      <h3 data-i18n="robotica_h"></h3>
+      <p class="coord" data-i18n="robotica_coord"></p>
+      <p class="desc" data-i18n="robotica_p1"></p>
+      <p class="desc" data-i18n="robotica_p2"></p>
+      <p class="source"><a href="https://www.facebook.com/share/p/1DA3Wxg6ci/" target="_blank" rel="noopener" data-i18n="robotica_link"></a></p>
+    </article>
   </section>
 
   <section id="podcasts">
@@ -595,7 +611,8 @@ footer a{font-weight:600}
       nav_people: "Colaboradores", nav_projects: "Próximos", nav_active: "Activos", nav_contact: "Contacto",
       hero_eyebrow: "Universidad Autónoma de Zacatecas · UAIE",
       role1: "Investigador", role2: "Coordinador del SEMeR", role3: "Coordinador de logística de CISTeMX 2027",
-      hero_lead: "Doctor en Tecnología Aplicada. Su trabajo se mueve entre la manufactura, la metrología y los procesos industriales: sistemas embebidos, visión por computadora, instrumentación óptica y control. Coordina el Seminario de Mecatrónica y Robótica (SEMeR) y la logística del Congreso Internacional de Sinergia Tecnológica Multidisciplinaria.",
+      role4: "Responsable del Laboratorio de Control y Procesos en Manufactura (IRM)",
+      hero_lead: "Doctor en Tecnología Aplicada. Su trabajo se mueve entre la manufactura, la metrología y los procesos industriales: sistemas embebidos, visión por computadora, instrumentación óptica y control. Coordina el Seminario de Mecatrónica y Robótica (SEMeR) y la logística del Congreso Internacional de Sinergia Tecnológica Multidisciplinaria. Es responsable del Laboratorio de Control y Procesos en Manufactura del programa de Ingeniería en Robótica y Mecatrónica (IRM) de la UAZ, del que depende el Club de Manufactura y Medios Digitales.",
       hero_cta1: "CISTeMX 2027 · 8–12 feb",
       hero_img_alt: "Ilustración de un haz láser rojo esparciéndose sobre una superficie grabada, portada de la serie de podcasts",
       hero_figcap: "Leer la rugosidad con luz: metrología óptica de superficies, una de sus líneas de investigación.",
@@ -607,6 +624,8 @@ footer a{font-weight:600}
       line3: "Sistemas embebidos y FPGA", line4: "Visión por computadora", line5: "Robótica y mecatrónica educativa",
       dt_affil: "Adscripción",
       dd_affil: "Unidad Académica de Ingeniería Eléctrica, UAZ. Campus Siglo XXI, Edificio E-12, Carretera Zacatecas–Guadalajara km 6, La Escondida, C.P. 98160, Zacatecas, Zac.",
+      dt_lab: "Laboratorio",
+      dd_lab: "Responsable del Laboratorio de Control y Procesos en Manufactura del programa de Ingeniería en Robótica y Mecatrónica (IRM) de la UAZ. De este laboratorio depende el Club de Manufactura y Medios Digitales.",
       dt_email: "Correo", copy_btn: "Copiar", copied: "Copiado ✓", dt_profiles: "Perfiles",
       dd_profiles: "Google Scholar (Gilberto Jiménez Díaz) · ResearchGate (Gilberto-Jimenez-2) · <a href='https://orcid.org/0000-0001-7146-1929' target='_blank' rel='noopener'>ORCID 0000-0001-7146-1929</a>",
       cistemx_sub: "El congreso internacional del SEMeR, con Gilberto en la coordinación de logística.",
@@ -643,7 +662,7 @@ footer a{font-weight:600}
       people_empty: "Sin coincidencias con ese nombre.",
       proj_h: "Proyectos próximos",
       proj_sub: "Lo que viene —congreso, concurso, artículo y docencia— y, debajo, la carpeta con cada ejercicio científico, tecnológico y matemático ya realizado.",
-      signup_banner: "<strong>¿Quieres unirte a un proyecto?</strong> Inscríbete con el botón de cada tarjeta o con este formulario general; ahí eliges cómo participar, incluido desde el Club de Manufactura.",
+      signup_banner: "<strong>¿Quieres unirte a un proyecto?</strong> Inscríbete con el botón de cada tarjeta o con este formulario general; ahí eliges cómo participar, incluido desde el Club de Manufactura y Medios Digitales.",
       signup_general: "Inscribirme a un proyecto",
       signup_btn: "Inscribirme →",
       signup_aria: "Inscribirme a: ",
@@ -670,7 +689,7 @@ footer a{font-weight:600}
       ex_count_one: " paquete de ejercicios", ex_count_many: " paquetes de ejercicios",
       ex_count_all: " en la carpeta", ex_count_some: " con ese criterio",
       active_h: "Proyectos activos",
-      active_sub: "Lo que está en marcha ahora: profesionistas que convierten su práctica en tesis.",
+      active_sub: "Lo que está en marcha ahora: profesionistas que convierten su práctica en tesis y docentes que llevan la robótica educativa al aula de primaria.",
       taller_when: "EN CURSO · UAZ",
       taller_h: "Taller 1 — Taller Profesionalizante de titulación en Control y Procesos en Manufactura",
       taller_coord: "Coordinado por <strong>Gilberto Jiménez Díaz</strong> · Universidad Autónoma de Zacatecas",
@@ -684,6 +703,12 @@ footer a{font-weight:600}
       mod3_status: "Siguiente etapa · tras retroalimentación de asesores",
       members_h: "Integrantes y tesis en desarrollo",
       members_sub: "Los 12 profesionistas del taller y el título de tesis que desarrolla cada uno.",
+      robotica_when: "ROBÓTICA EDUCATIVA · CLAUSURA 27 NOV 2026",
+      robotica_h: "Taller de Capacitación en Robótica para Docentes de Educación Básica",
+      robotica_coord: "Impartido por <strong>Gilberto Jiménez Díaz</strong> · SEMeR, programa de Ingeniería en Robótica y Mecatrónica (IRM), UAIE-UAZ",
+      robotica_p1: "Taller impulsado por el SEMeR dentro del programa de Ingeniería en Robótica y Mecatrónica, impartido a maestras y maestros de la Escuela Primaria Francisco Berumen Varela. Su propósito es fortalecer las competencias tecnológicas del personal docente en robótica educativa para aplicarlas en el aula y apoyar la puesta en marcha de un Club de Robótica en la escuela primaria.",
+      robotica_p2: "Las y los participantes trabajaron conceptos de robótica, programación y automatización con metodologías para desarrollar habilidades científicas, tecnológicas y de resolución de problemas en niñas y niños, fomentando el interés por las áreas STEM. La edición concluyó con su ceremonia de clausura el 27 de noviembre de 2026, reconociendo el compromiso de los docentes participantes.",
+      robotica_link: "Publicación de la UAIE-UAZ en Facebook (29 nov 2026) →",
       pod_h: "Podcasts y reels",
       pod_sub: "Audios breves, de 5 a 6 minutos, sobre sus días grandes y sus artículos, con Chamán y Valeria. Y versiones cortas tipo reel, de 60 a 90 segundos, para la publicidad del SEMeR y de CISTeMX.",
       ep1_alt: "Ilustración de un heliodón de mesa con su sombra larga",
@@ -712,7 +737,8 @@ footer a{font-weight:600}
       nav_people: "Collaborators", nav_projects: "Upcoming", nav_active: "Active", nav_contact: "Contact",
       hero_eyebrow: "Autonomous University of Zacatecas (UAZ) · UAIE",
       role1: "Researcher", role2: "Coordinator of SEMeR", role3: "Logistics coordinator of CISTeMX 2027",
-      hero_lead: "PhD in Applied Technology. His work moves between manufacturing, metrology and industrial processes: embedded systems, computer vision, optical instrumentation and control. He coordinates the Seminar on Mechatronics and Robotics (SEMeR) and the logistics of the International Congress on Multidisciplinary Technological Synergy.",
+      role4: "Head of the Control and Manufacturing Processes Laboratory (IRM)",
+      hero_lead: "PhD in Applied Technology. His work moves between manufacturing, metrology and industrial processes: embedded systems, computer vision, optical instrumentation and control. He coordinates the Seminar on Mechatronics and Robotics (SEMeR) and the logistics of the International Congress on Multidisciplinary Technological Synergy. He heads the Control and Manufacturing Processes Laboratory of the Robotics and Mechatronics Engineering (IRM) program at UAZ, under which the Manufacturing and Digital Media Club operates.",
       hero_cta1: "CISTeMX 2027 · Feb 8–12",
       hero_img_alt: "Illustration of a red laser beam scattering over an engraved surface, cover of the podcast series",
       hero_figcap: "Reading roughness with light: optical surface metrology, one of his research lines.",
@@ -724,6 +750,8 @@ footer a{font-weight:600}
       line3: "Embedded systems and FPGA", line4: "Computer vision", line5: "Robotics and mechatronics education",
       dt_affil: "Affiliation",
       dd_affil: "Academic Unit of Electrical Engineering (UAIE), UAZ. Campus Siglo XXI, Building E-12, Zacatecas–Guadalajara Highway km 6, La Escondida, ZIP 98160, Zacatecas, Mexico.",
+      dt_lab: "Laboratory",
+      dd_lab: "Head of the Control and Manufacturing Processes Laboratory of the Robotics and Mechatronics Engineering (IRM) program at UAZ. The Manufacturing and Digital Media Club operates under this laboratory.",
       dt_email: "Email", copy_btn: "Copy", copied: "Copied ✓", dt_profiles: "Profiles",
       dd_profiles: "Google Scholar (Gilberto Jiménez Díaz) · ResearchGate (Gilberto-Jimenez-2) · <a href='https://orcid.org/0000-0001-7146-1929' target='_blank' rel='noopener'>ORCID 0000-0001-7146-1929</a>",
       cistemx_sub: "SEMeR's international congress, with Gilberto coordinating logistics.",
@@ -760,7 +788,7 @@ footer a{font-weight:600}
       people_empty: "No matches for that name.",
       proj_h: "Upcoming projects",
       proj_sub: "What comes next —congress, contest, article and teaching— and, below, the folder with every scientific, technological and mathematical exercise completed so far.",
-      signup_banner: "<strong>Want to join a project?</strong> Sign up with the button on each card or with this general form; there you choose how to take part, including through the Manufacturing Club.",
+      signup_banner: "<strong>Want to join a project?</strong> Sign up with the button on each card or with this general form; there you choose how to take part, including through the Manufacturing and Digital Media Club.",
       signup_general: "Sign up for a project",
       signup_btn: "Sign up →",
       signup_aria: "Sign up for: ",
@@ -787,7 +815,7 @@ footer a{font-weight:600}
       ex_count_one: " exercise package", ex_count_many: " exercise packages",
       ex_count_all: " in the folder", ex_count_some: " matching",
       active_h: "Active projects",
-      active_sub: "What is under way right now: professionals turning their practice into theses.",
+      active_sub: "What is under way right now: professionals turning their practice into theses, and teachers bringing educational robotics into the primary-school classroom.",
       taller_when: "IN PROGRESS · UAZ",
       taller_h: "Workshop 1 — Professional degree-completion workshop in Control and Manufacturing Processes",
       taller_coord: "Coordinated by <strong>Gilberto Jiménez Díaz</strong> · Autonomous University of Zacatecas (UAZ)",
@@ -801,6 +829,12 @@ footer a{font-weight:600}
       mod3_status: "Next stage · after advisor feedback",
       members_h: "Members and theses in development",
       members_sub: "The workshop's 12 professionals and the thesis title each one is developing.",
+      robotica_when: "EDUCATIONAL ROBOTICS · CLOSING NOV 27, 2026",
+      robotica_h: "Robotics Training Workshop for Basic Education Teachers",
+      robotica_coord: "Taught by <strong>Gilberto Jiménez Díaz</strong> · SEMeR, Robotics and Mechatronics Engineering (IRM) program, UAIE-UAZ",
+      robotica_p1: "A workshop promoted by SEMeR within the Robotics and Mechatronics Engineering program, taught to teachers at the Francisco Berumen Varela Primary School. Its purpose is to strengthen teachers' technological skills in educational robotics so they can apply them in the classroom and support the launch of a Robotics Club at the primary school.",
+      robotica_p2: "Participants worked on robotics, programming and automation concepts, with methodologies to develop scientific, technological and problem-solving skills in children, fostering interest in STEM fields. The edition concluded with its closing ceremony on November 27, 2026, recognizing the participating teachers' commitment.",
+      robotica_link: "UAIE-UAZ post on Facebook (Nov 29, 2026) →",
       pod_h: "Podcasts and reels",
       pod_sub: "Short audios, 5 to 6 minutes long, about his big days and his articles, with Chamán and Valeria. Plus short reel versions, 60 to 90 seconds, for SEMeR and CISTeMX publicity.",
       ep1_alt: "Illustration of a tabletop heliodon with its long shadow",
